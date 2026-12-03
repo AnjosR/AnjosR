@@ -29,15 +29,17 @@
 ---
 ## 👨🏻‍💻 &nbsp;About Me
 
-<p>👋 &nbsp;Hi! I'm <strong>Ruan Anjos</strong>, a Full Stack Developer with a strong focus on Backend Engineering, currently working as a Software Engineer Intern at <strong>RGM Tecnologia</strong>.</p>
+<p>👋 &nbsp;Hi! I'm <strong>Ruan Anjos</strong>, a <strong>Full Stack Developer</strong> with a solid backend foundation — currently open to new opportunities.</p>
 
-<p>💡 &nbsp;I'm passionate about <strong>Clean Architecture</strong>, <strong>SOLID principles</strong>, and <strong>Test-Driven Development (TDD)</strong> using Vitest. My work spans from structuring robust APIs to developing data-driven solutions and web applications.</p>
+<p>💡 &nbsp;I care about writing clean, maintainable code — applying <strong>Clean Architecture</strong>, <strong>SOLID principles</strong>, and <strong>Test-Driven Development (TDD)</strong> with Vitest. My work spans from designing robust REST APIs to building data-driven solutions and responsive web applications.</p>
 
-<p>🚀 &nbsp;Currently building scalable systems using <strong>TypeScript</strong>, <strong>Node.js</strong>, and <strong>Python</strong>, while managing workflows with strict Git hooks and Conventional Commits.</p>
+<p>🚀 &nbsp;I build end-to-end with <strong>TypeScript</strong>, <strong>Node.js</strong>, <strong>React</strong> & <strong>Next.js</strong>, backed by <strong>PostgreSQL</strong> / <strong>MongoDB</strong> and <strong>Prisma</strong> — also working with <strong>Python</strong>, <strong>Docker</strong>, and disciplined Git workflows (Git hooks & Conventional Commits).</p>
 
-<p>💼 &nbsp;I have built the <strong>Field Guide (GUIAFCA)</strong> PWA for offline botanical cataloging, developed the <strong>NeoLife</strong> full-stack hospital management system, and architected solutions for <strong>CERAC</strong> and the <strong>PET-Saúde</strong> program.</p>
+<p>💼 &nbsp;Experience: I worked as a <strong>Software Engineering Intern & Requirements Engineer</strong> at <strong>RGM Tecnologia</strong> — authoring detailed API/database specifications and running manual QA (Postman/Bruno) within a Scrum team — and as a <strong>Research Fellow</strong> at <strong>UESPI</strong>, building health-indicator dashboards and automating reports with a <strong>Django + PostgreSQL</strong> backend and <strong>Python</strong> (Pandas/NumPy) data analysis.</p>
 
-<p>🎓 &nbsp;Undergraduate student in Computer Systems at <strong>Universidade Estadual do Piauí (UESPI)</strong> (Expected 2026)</p>
+<p>🧩 &nbsp;Highlighted projects: <strong>Field Guide (GUIAFCA)</strong>, an offline-first PWA for botanical cataloging (Next.js, React, MongoDB); <strong>Casas de Sementes</strong>, a full-stack freelance app with role-based access control (TypeScript/Node, Prisma, React); and <strong>Cores Vivas</strong>, an edtech project that turns kids' drawings into animated 3D scenes (Node/Fastify, Three.js).</p>
+
+<p>🎓 &nbsp;Undergraduate student in Computer Systems at <strong>Universidade Estadual do Piauí (UESPI)</strong> — expected 2026.</p>
 
 ---
 
