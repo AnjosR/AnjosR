@@ -6,9 +6,6 @@
     <a href="https://www.linkedin.com/in/ruan-anjos-0b95712b3/">
         <img src="https://img.shields.io/badge/LinkedIn-1A1614?style=for-the-badge&logo=linkedin&logoColor=ffffff" />
     </a>
-    <a href="https://github.com/AnjosR">
-        <img src="https://img.shields.io/badge/GitHub-322C27?style=for-the-badge&logo=github&logoColor=fffff" />
-    </a>
     <a href="mailto:anjosruanp@gmail.com">
         <img src="https://img.shields.io/badge/Email-1A1614?style=for-the-badge&logo=gmail&logoColor=fffff" />
     </a>
